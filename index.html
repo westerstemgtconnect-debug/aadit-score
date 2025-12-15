@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aadit Manikkavel STEM Score Overview</title>
+
+<style>
+:root {
+  --bg:#f5f5f5; --text:#111; --muted:#666;
+  --card:#fff; --border:#e0e0e0;
+
+  --red:#e25c5c; --orange:#f3a257;
+  --yellow:#f6d463; --green:#2ea66f;
+  --darkgreen:#006400;
+
+  --bar-height:44px; --bar-width:82%;
+
+  --w-dnm:0%; --w-app:0%; --w-meet:0%;
+  --w-mast:0%; --w-mastsch:0%;
+  --marker-left:0%;
+}
+
+body{
+  background:var(--bg); color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;
+  margin:0; padding:32px 20px 60px;
+  text-align:center;
+}
+.page{max-width:900px;margin:0 auto}
+h1{font-size:28px;margin-bottom:8px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+
+.card{
+  background:var(--card); border:1px solid var(--border);
+  border-radius:10px; padding:20px; margin:20px 0;
+  text-align:left;
+}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.label{color:var(--muted);font-size:13px}
+.value{font-size:16px}
+
+.bar-wrap{margin:26px auto 10px;width:var(--bar-width);position:relative}
+.bar{
+  display:grid;
+  grid-template-columns:
+    var(--w-dnm) var(--w-app) var(--w-meet)
+    var(--w-mast) var(--w-mastsch);
+  height:var(--bar-height);
+  border:1px solid var(--border);
+  border-radius:8px; overflow:hidden;
+}
+.seg{height:100%}
+.dnm{background:var(--red)}
+.app{background:var(--orange)}
+.meet{background:var(--yellow)}
+.mast{background:var(--green)}
+.mastsch{background:var(--darkgreen)}
+
+.marker{
+  position:absolute; top:-6px;
+  left:var(--marker-left);
+  width:2px;
+  height:calc(var(--bar-height) + 12px);
+  background:#111; border-radius:2px;
+}
+
+.legend{
+  display:grid; grid-template-columns:repeat(5,1fr);
+  gap:10px; margin:10px auto 0;
+  width:var(--bar-width); font-size:12px;
+  color:var(--muted);
+}
+.legend-item{display:flex;align-items:center;gap:6px}
+.swatch{width:12px;height:12px;border-radius:3px}
+
+.score-summary{
+  display:flex; gap:16px; flex-wrap:wrap;
+  margin-top:16px;
+}
+.summary-box{
+  flex:1; min-width:240px;
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:10px; padding:16px;
+}
+.level{font-weight:bold;font-size:18px}
+.desc{margin-top:8px;color:var(--muted);font-size:14px}
+
+.averages{
+  display:grid; grid-template-columns:repeat(3,1fr);
+  gap:12px; margin-top:14px;
+}
+.avg{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:10px; padding:12px;
+  text-align:center;
+}
+.avg .label{font-size:12px}
+.avg .value{font-size:18px}
+</style>
+</head>
+
+<body>
+<div class="page">
+  <h1>Aadit Manikkavel</h1>
+  <div class="sub">STEM Winter Finals — December 12, 2025</div>
+
+  <div class="card">
+    <div class="grid">
+      <div><div class="label">Name</div><div class="value">Aadit Manikkavel</div></div>
+      <div><div class="label">Date of Birth</div><div class="value">05/14/2013</div></div>
+      <div><div class="label">Grade</div><div class="value">7th</div></div>
+      <div><div class="label">School</div><div class="value">Wester Middle School</div></div>
+      <div><div class="label">Test</div><div class="value">STEM Winter Finals</div></div>
+      <div><div class="label">Date</div><div class="value">December 12, 2025</div></div>
+    </div>
+
+    <div class="bar-wrap">
+      <div class="bar">
+        <div class="seg dnm"></div>
+        <div class="seg app"></div>
+        <div class="seg meet"></div>
+        <div class="seg mast"></div>
+        <div class="seg mastsch"></div>
+      </div>
+      <div class="marker"></div>
+    </div>
+
+    <div class="legend">
+      <div class="legend-item"><span class="swatch dnm"></span>Did Not Meet</div>
+      <div class="legend-item"><span class="swatch app"></span>Approaches</div>
+      <div class="legend-item"><span class="swatch meet"></span>Meets</div>
+      <div class="legend-item"><span class="swatch mast"></span>Masters</div>
+      <div class="legend-item"><span class="swatch mastsch"></span>Masters-Scholarly</div>
+    </div>
+
+    <div class="score-summary">
+      <div class="summary-box">
+        <div class="label">Raw Score</div>
+        <div class="value">4943 / 4945</div>
+      </div>
+      <div class="summary-box">
+        <div class="label">Performance Level</div>
+        <div class="level">Masters-Scholarly</div>
+        <div class="desc">
+          Your child exhibits scholarly mastery of the course content,
+          performing at an advanced level that reflects outstanding
+          preparation for college and career success.
+        </div>
+      </div>
+      <div class="summary-box">
+        <div class="label">Percentile</div>
+        <div class="value">100</div>
+      </div>
+    </div>
+
+    <div class="averages">
+      <div class="avg"><div class="label">State Average</div><div class="value">3932</div></div>
+      <div class="avg"><div class="label">District Average</div><div class="value">4232</div></div>
+      <div class="avg"><div class="label">Campus Average</div><div class="value">4778</div></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const maxScore = 4945;
+const score = 4943;
+
+const cuts = {
+  dnm: 1070,
+  app: 1616,
+  meet: 1745,
+  mast: 4000
+};
+
+const pct = v => (v / maxScore) * 100;
+
+const wDNM = pct(cuts.dnm);
+const wAPP = pct(cuts.app - cuts.dnm);
+const wMEET = pct(cuts.meet - cuts.app);
+const wMAST = pct(cuts.mast - cuts.meet);
+const wSCH = 100 - (wDNM + wAPP + wMEET + wMAST);
+
+let marker = pct(score);
+const scholarlyStart = 100 - wSCH;
+marker = Math.max(marker, scholarlyStart);
+
+const r = document.documentElement.style;
+r.setProperty('--w-dnm', wDNM + '%');
+r.setProperty('--w-app', wAPP + '%');
+r.setProperty('--w-meet', wMEET + '%');
+r.setProperty('--w-mast', wMAST + '%');
+r.setProperty('--w-mastsch', wSCH + '%');
+r.setProperty('--marker-left', marker + '%');
+</script>
+
+</body>
+</html>
